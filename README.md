@@ -14,3 +14,6 @@ A simple, structured single-page CV built using HTML5. This project focuses on s
 
 ## Purpose
 Created as part of the Single-Page CV Project to practise semantic HTML and build a well-structured CV webpage.
+
+## Project URL
+https://github.com/VANSH-AGARWAL-collab/Single-Page-CV
